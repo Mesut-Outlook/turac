@@ -57,6 +57,7 @@ button:focus-visible{outline:3px solid #fff;outline-offset:3px}
 #dur{right:var(--pay)}#ses{right:calc(var(--pay) + 54px)}#tam{right:calc(var(--pay) + 108px)}
 .dugme[hidden]{display:none}
 </style>
+<script data-goatcounter="https://turac.goatcounter.com/count" async src="https://gc.zgo.at/count.v5.js" crossorigin="anonymous" integrity="sha384-atnOLvQb9t+jTSipvd75X2yginT4PjVbqDdlJAmxMm+wYElFmeR6EmLP5bYeoRVQ"></script>
 </head>
 <body>
 <div id="sahne">
@@ -1611,6 +1612,7 @@ function sifirla() { parca = []; yazi = []; halka = []; afis = null; artik = 0; 
 // Etabı değiştiren tek yer: kanal, şehir ve hazır parçalar birlikte yenilenir
 function etapSec(n) { ei = n; etapKur(n); parselKur(); dosemeler.clear(); }
 function basla() {
+  window.goatcounter?.count?.({ path: `oyna-etap-${ei + 1}`, title: `${ei + 1}. etap başladı`, event: true });
   sesAc(); S = yeniOyun(zi); sifirla(); durum = 'oyun'; goster(null); document.activeElement?.blur(); afis = { a: `${ei + 1}. ${E.ad.toLocaleUpperCase('tr')}`, b: E.ders, o: 3.4 };
   if (dokunmatik && !tamKapali && !tamMi()) tamAc();
 }
